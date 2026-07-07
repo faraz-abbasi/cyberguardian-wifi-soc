@@ -1,0 +1,8 @@
+# CyberGuardian backend dependencies.
+# Install into a fresh venv:  pip install -r requirements.txt
+fastapi==0.139.0
+uvicorn==0.50.2
+pydantic==2.13.4
+google-genai==2.10.0     # Gemini SDK (reads GEMINI_API_KEY from the environment)
+mcp==1.28.1              # Model Context Protocol server + client
+python-dotenv==1.2.2     # loads GEMINI_API_KEY from backend/.env (never committed)
